@@ -1,0 +1,36 @@
+# Site configuration for minifunctions.com, built with `make build`.
+# The paths are relative to the repository root. The layouts in _layouts/
+# come from themes/minifunctions in ssg-themes.github.io
+# (`make theme-sync`).
+
+site_name = "Mini Functions"
+site_title = "Mini Functions: Rust utility and wrapper functions"
+site_description = "Mini Functions is a Rust library of utility and wrapper functions. Version 0.0.13 is the final release; this site lists the crates to use instead."
+base_url = "https://minifunctions.com"
+language = "en-GB"
+
+content_dir = "_posts"
+template_dir = "_layouts"
+output_dir = "public"
+
+# English at the root, German, Spanish and French under /de/, /es/, /fr/.
+[i18n]
+default_locale = "en"
+locales = ["en", "de", "es", "fr"]
+url_prefix = "sub_path"
+
+# Agentic discovery: /agents.txt, permissive because the site exists to
+# be read. No /.well-known/ai-plugin.json or mcp.json: they would name an
+# OpenAPI file, an MCP endpoint and a mailbox the site does not have.
+[agents]
+agents_txt = true
+ai_plugin = false
+
+[agents.mcp]
+enabled = false
+
+# Security headers in `_headers`, which Cloudflare Workers static assets
+# apply to every response (wrangler.jsonc serves public/). The per-page
+# CSP script hashes can only come from here; the zone adds the rest.
+[edge_headers]
+targets = ["netlify", "cloudflare"]
