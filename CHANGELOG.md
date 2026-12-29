@@ -8,6 +8,9 @@ All notable changes to minifunctions.com are documented here.
 
 ### Changed
 
+- The Cloudflare Workers say what they are: `minifunctions` is now `minifunctions-site` and
+  `minifunctions-preview` is now `minifunctions-site-preview`. The route and the site are
+  unchanged.
 - The layouts come from the renamed, brand-free `toolkit` theme
   (formerly `minifunctions`) in ssg-themes.github.io. The product copy
   the old layouts printed now lives in each page's front matter, so

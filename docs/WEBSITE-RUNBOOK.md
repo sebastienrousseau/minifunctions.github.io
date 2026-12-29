@@ -19,6 +19,9 @@ from this repository; docs.rs publishes it. docs.minifunctions.com should
 query kept (zone rules, see the log).
 
 ## 1. Hosting and deploy
+- [x] Workers named by product and type
+  (2026-12-29: `minifunctions` is now `minifunctions-site` and `minifunctions-preview` is now
+  `minifunctions-site-preview`; earlier entries use the old names.)
 - [x] wrangler config: preview and env.production, route minifunctions.com/*
   (`wrangler.jsonc`: `minifunctions-preview` on workers.dev,
   `env.production` `minifunctions` with route `minifunctions.com/*`,

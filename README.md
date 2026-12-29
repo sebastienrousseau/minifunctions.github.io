@@ -75,9 +75,9 @@ images and nothing else outside the site.
 `public/`:
 
 - pull request: a `wrangler deploy --dry-run` of both Workers;
-- push to a `feat/**` branch: the `minifunctions-preview` Worker on
+- push to a `feat/**` branch: the `minifunctions-site-preview` Worker on
   workers.dev;
-- push to `main`: the `minifunctions` Worker on the `minifunctions.com/*`
+- push to `main`: the `minifunctions-site` Worker on the `minifunctions.com/*`
   route.
 
 `.github/workflows/quality-gate.yml` runs `make build` on every pull
